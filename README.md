@@ -18,8 +18,11 @@ Most of what I build is web software in C#/.NET.
 
 ### Tech I use
 
-C#, ASP.NET Core, Blazor, EF Core, PostgreSQL · C++, PHP · Linux, Docker, nginx ·
-GitHub Actions, xUnit, Testcontainers, Playwright · getting better at Python and TypeScript
+- **Backend:** C#, ASP.NET Core, Blazor, EF Core, PostgreSQL
+- **Also:** C++, PHP
+- **Infrastructure:** Linux, Docker, nginx
+- **Testing & CI:** GitHub Actions, xUnit, Testcontainers, Playwright
+- **Learning:** Python, TypeScript
 
 ### Outside of code
 
